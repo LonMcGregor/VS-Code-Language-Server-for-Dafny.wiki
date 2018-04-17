@@ -51,6 +51,7 @@ Note: Due to a dependency issue in ggrov/dafny, you need to build the Dafny.sln 
 * Select the dafnyserver.exe process
 If this is not listed yet, open a .dfy file to start the dafny server for verifying
 If it crashes, make sure the VS Code extension restarted dafnyserver, then use Debug > Re-attach
+If it crashes, check the output view in visual studio for the exception type. Then use the Exception settings dialog to enable breaking on exception thrown for that specific exception.Otherwise, VS may just stop debugging when the dafnyserver exe quits unexpectedly.
 
 ## VS Code Language Server
 * In the server VS Code instance, go to debugging side panel
