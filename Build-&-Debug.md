@@ -2,6 +2,9 @@ Instructions adapted from
 * https://github.com/Microsoft/dafny/wiki/INSTALL
 * https://github.com/LonMcGregor/VS-Code-Language-Server-for-Dafny/README.md
 
+# Branch
+Tactics are being developed on the tactics branch. Make sure to switch branch if needed.
+
 # Prerequisites
 Visual Studio 2017 - https://www.visualstudio.com/
 * Visual Studio should be set up for .NET development
@@ -24,7 +27,7 @@ Third, build the following projects in the following order:
 * boogie\Source\Boogie.sln
 * dafny\Source\Dafny.sln
 * dafny\Source\DafnyExtension.sln
-Note: Due to a dependency issue in ggrov/dafny, you need to build the Dafny.sln twice to make sure it is completely built.
+Note: Due to a dependency issue in ggrov/dafny, you may need to build the Dafny.sln twice to make sure it is completely built.
 
 ## VS Code Extension
 ### Server
@@ -40,9 +43,9 @@ Note: Due to a dependency issue in ggrov/dafny, you need to build the Dafny.sln 
 * Close the experimental instance when this completes
 * In the client, find the dafny folder
 * Copy this to something like dafny_default
-* In the original dafny folder, find the part with the executables and libraries
-* Overwrite these with the ones you have built in the eariler step (i.e. the ones that have tactics support)
-
+* Find the file client/updateDafnyBuild.sh
+* Set the appropriate paths in this file and run it from within the client directory (this is a bash script)
+* Alternatively, find the Dafny build directory and copy the binaries you have built in the eariler step (i.e. the ones that have tactics support)
 
 # Debugging
 ## DafnyServer Executable
